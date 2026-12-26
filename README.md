@@ -101,6 +101,6 @@ On each push and pull request, CI validates every mod and the marketplace manife
 
 1. Copy `mods/_template` to `mods/<name>`. Set `name` and `description` in `.claude-plugin/plugin.json`.
 2. Add an entry to `.claude-plugin/marketplace.json` with `"source": "./mods/<name>"`.
-3. Add a row to the Mods table in this README.
+3. Add a row to the Mods table in this README, and a step to [SETUP.md](SETUP.md).
 4. If the mod adapts someone else's code, credit it in [NOTICE](NOTICE).
 5. Run `claude plugin validate` and `claude plugin test` on the mod.
