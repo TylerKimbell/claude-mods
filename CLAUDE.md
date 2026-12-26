@@ -2,6 +2,7 @@
 
 A public marketplace of Claude Code mods: one folder per mod under `mods/`, listed in `.claude-plugin/marketplace.json`.
 
+- **At the start of a session,** load the `unslop` skill before your first reply, where it is installed. Apply it to everything a person reads: replies, the text a mod shows, docs, PR text, and commit messages.
 - **Setting up a machine** ("install the mods", "set this laptop up"): follow `SETUP.md`. Its step 2 says where the `claude` command is when it is not on PATH.
 - **Adding a mod:** follow "Add a mod to the marketplace" in `README.md`.
 - **Before a commit,** run `claude plugin validate mods/<name>` and `claude plugin test mods/<name>` on each mod you changed.
